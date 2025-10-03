@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChemLab Pro - Laboratorio Químico Virtual</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+            background: #0a0a0f;
+            min-height: 100vh;
+            position: relative;
+            overflow-x: hidden;
+            color: #ffffff;
+        }
+
+        /* Fondo simple */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 50% 50%, rgba(0, 212, 255, 0.1) 0%, transparent 70%);
+            z-index: -1;
+        }
+
+        /* Navbar futurista */
+        .navbar {
+            background: rgba(10, 10, 15, 0.8);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0, 212, 255, 0.2);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 30px rgba(0, 212, 255, 0.1);
+            position: relative;
+        }
+
+
+
+        .logo {
+            font-family: 'Orbitron', monospace;
+            font-size: 1.8rem;
+            font-weight: 900;
+            background: linear-gradient(45deg, #00d4ff, #7c3aed, #ff0066);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nav-menu a:hover {
+            color: #00d4ff;
+        }
+
+        /* Container principal */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Hero section futurista */
+        .hero {
+            text-align: center;
+            margin-bottom: 4rem;
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .hero h1 {
+            font-family: 'Orbitron', monospace;
+            font-size: 4rem;
+            font-weight: 900;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(45deg, #00d4ff, #ffffff, #7c3aed);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+        }
+
+
+
+        .hero p {
+            font-size: 1.4rem;
+            color: rgba(255, 255, 255, 0.8);
+            font-weight: 400;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Tarjeta principal futurista */
+        .main-card {
+            background: rgba(15, 15, 25, 0.9);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            border-radius: 24px;
+            padding: 3rem;
+            box-shadow: 
+                0 25px 50px rgba(0, 0, 0, 0.5),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            margin-bottom: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+
+
+        /* Formulario futurista */
+        .form-group {
+            margin-bottom: 2.5rem;
+            position: relative;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            color: #00d4ff;
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-family: 'Orbitron', monospace;
+        }
+
+        .input-field {
+            width: 100%;
+            padding: 1.2rem;
+            border: 2px solid rgba(0, 212, 255, 0.3);
+            border-radius: 12px;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            background: rgba(0, 0, 0, 0.3);
+            color: #ffffff;
+            backdrop-filter: blur(10px);
+            position: relative;
+        }
+
+        .input-field::placeholder {
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .input-field:focus {
+            outline: none;
+            border-color: #00d4ff;
+            background: rgba(0, 212, 255, 0.1);
+            box-shadow: 
+                0 0 20px rgba(0, 212, 255, 0.3),
+                inset 0 0 20px rgba(0, 212, 255, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .dropdown {
+            width: 100%;
+            padding: 1.2rem;
+            border: 2px solid rgba(0, 212, 255, 0.3);
+            border-radius: 12px;
+            font-size: 1.1rem;
+            background: rgba(0, 0, 0, 0.3);
+            color: #ffffff;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .dropdown option {
+            background: #1a1a2e;
+            color: #ffffff;
+        }
+
+        .dropdown:focus {
+            outline: none;
+            border-color: #00d4ff;
+            background: rgba(0, 212, 255, 0.1);
+            box-shadow: 
+                0 0 20px rgba(0, 212, 255, 0.3),
+                inset 0 0 20px rgba(0, 212, 255, 0.1);
+            transform: translateY(-2px);
+        }
+
+        /* Checkboxes futuristas */
+        .checkbox-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.2rem;
+            margin-top: 1.5rem;
+        }
+
+        .checkbox-card {
+            background: rgba(0, 0, 0, 0.4);
+            border: 2px solid rgba(124, 58, 237, 0.3);
+            border-radius: 16px;
+            padding: 1.2rem;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+
+        .checkbox-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(124, 58, 237, 0.2), transparent);
+            transition: left 0.6s ease;
+        }
+
+        .checkbox-card:hover {
+            background: rgba(124, 58, 237, 0.2);
+            transform: translateY(-2px);
+            border-color: #7c3aed;
+        }
+
+        .checkbox-card.selected {
+            background: rgba(0, 212, 255, 0.2);
+            border-color: #00d4ff;
+            box-shadow: 
+                0 0 30px rgba(0, 212, 255, 0.4),
+                inset 0 0 20px rgba(0, 212, 255, 0.1);
+        }
+
+        .checkbox-card input[type="checkbox"] {
+            width: 24px;
+            height: 24px;
+            accent-color: #00d4ff;
+            border-radius: 4px;
+        }
+
+        .checkbox-card label {
+            font-weight: 600;
+            cursor: pointer;
+            margin: 0;
+            color: #ffffff;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Botones futuristas */
+        .btn-primary {
+            background: linear-gradient(135deg, #00d4ff, #7c3aed);
+            color: white;
+            border: 2px solid transparent;
+            padding: 1.2rem 2rem;
+            border-radius: 16px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            font-family: 'Orbitron', monospace;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            width: 100%;
+            margin-bottom: 1.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 212, 255, 0.3);
+        }
+
+        .btn-primary:active {
+            transform: translateY(0);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, #ff0066, #ff9800);
+            color: white;
+            border: 2px solid transparent;
+            padding: 1rem 2rem;
+            border-radius: 16px;
+            font-size: 1rem;
+            font-weight: 600;
+            font-family: 'Orbitron', monospace;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(255, 0, 102, 0.3);
+        }
+
+        /* Feedback futurista */
+        .feedback {
+            padding: 1.5rem;
+            border-radius: 16px;
+            margin-top: 1.5rem;
+            font-weight: 600;
+            font-size: 1.1rem;
+            display: none;
+            align-items: center;
+            gap: 1rem;
+            position: relative;
+            backdrop-filter: blur(15px);
+        }
+
+        .feedback.success {
+            background: rgba(0, 255, 127, 0.15);
+            color: #00ff7f;
+            border: 2px solid rgba(0, 255, 127, 0.4);
+            box-shadow: 
+                0 0 30px rgba(0, 255, 127, 0.3),
+                inset 0 0 20px rgba(0, 255, 127, 0.1);
+        }
+
+        .feedback.error {
+            background: rgba(255, 0, 102, 0.15);
+            color: #ff0066;
+            border: 2px solid rgba(255, 0, 102, 0.4);
+            box-shadow: 
+                0 0 30px rgba(255, 0, 102, 0.3),
+                inset 0 0 20px rgba(255, 0, 102, 0.1);
+        }
+
+
+
+        /* Iconos decorativos */
+        .atom-icon {
+            width: 24px;
+            height: 24px;
+            fill: currentColor;
+        }
+
+        /* Estilos para el resultado */
+        .resultado {
+            margin-top: 2rem;
+            padding: 2rem;
+            border-radius: 16px;
+            backdrop-filter: blur(15px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .resultado.correcto {
+            background: rgba(0, 255, 127, 0.15);
+            border: 2px solid rgba(0, 255, 127, 0.4);
+            box-shadow: 
+                0 0 30px rgba(0, 255, 127, 0.3),
+                inset 0 0 20px rgba(0, 255, 127, 0.1);
+        }
+
+        .resultado.incorrecto {
+            background: rgba(255, 0, 102, 0.15);
+            border: 2px solid rgba(255, 0, 102, 0.4);
+            box-shadow: 
+                0 0 30px rgba(255, 0, 102, 0.3),
+                inset 0 0 20px rgba(255, 0, 102, 0.1);
+        }
+
+        .respuesta-correcta h3 {
+            color: #00ff7f;
+            font-family: 'Orbitron', monospace;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .respuesta-incorrecta h3 {
+            color: #ff0066;
+            font-family: 'Orbitron', monospace;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .respuesta-correcta p, .respuesta-incorrecta p {
+            margin: 0.5rem 0;
+            font-size: 1.1rem;
+        }
+
+        .errores {
+            margin: 1rem 0;
+        }
+
+        .respuesta-correcta-info {
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .respuesta-correcta-info h4 {
+            color: #00d4ff;
+            font-family: 'Orbitron', monospace;
+            margin-bottom: 1rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .navbar {
+                padding: 1rem;
+            }
+
+            .nav-menu {
+                gap: 1rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .container {
+                padding: 1rem;
+            }
+
+            .main-card {
+                padding: 1.5rem;
+            }
+
+            .checkbox-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <svg class="atom-icon" viewBox="0 0 24 24" style="width: 32px; height: 32px;">
+                <defs>
+                    <linearGradient id="atomGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#00d4ff"/>
+                        <stop offset="50%" style="stop-color:#7c3aed"/>
+                        <stop offset="100%" style="stop-color:#ff0066"/>
+                    </linearGradient>
+                </defs>
+                <circle cx="12" cy="12" r="2" fill="url(#atomGradient)"/>
+                <ellipse cx="12" cy="12" rx="8" ry="3" fill="none" stroke="url(#atomGradient)" stroke-width="1.5" opacity="0.8"/>
+                <ellipse cx="12" cy="12" rx="8" ry="3" fill="none" stroke="url(#atomGradient)" stroke-width="1.5" opacity="0.6" transform="rotate(60 12 12)"/>
+                <ellipse cx="12" cy="12" rx="8" ry="3" fill="none" stroke="url(#atomGradient)" stroke-width="1.5" opacity="0.4" transform="rotate(120 12 12)"/>
+            </svg>
+            ChemLab Pro
+        </div>
+        <ul class="nav-menu">
+            <li><a href="../html/index.html">Inicio</a></li>
+            <li><a href="../html/ejercicios.html">Ejercicios</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="hero">
+            <h1>Laboratorio Virtual</h1>
+            <p>Domina las valencias químicas con tecnología de vanguardia • Experimenta • Aprende • Evoluciona</p>
+        </div>
+
+        <!-- Tarjeta principal -->
+        <div class="main-card">
+            <div id="contenedor-ejercicio">
+                <!-- Nombre del elemento actual -->
+                <div class="form-group">
+                    <h2 style="font-family: 'Orbitron', monospace; font-size: 3rem; color: #00d4ff; text-align: center; margin-bottom: 1rem; text-transform: capitalize; letter-spacing: 3px;">
+                        Elemento: <span id="nombre-elemento-mostrar">Hidrógeno</span>
+                    </h2>
+                </div>
+
+                <!-- Símbolo químico a ingresar -->
+                <div class="form-group">
+                    <label for="simbolo-elemento">⚛️ Símbolo químico:</label>
+                    <input type="text" id="simbolo-elemento" class="input-field" placeholder="Ej: H, Li, Na, Ca..." maxlength="4" autofocus>
+                </div>
+
+                <!-- Tipo de valencia -->
+                <div class="form-group">
+                    <label for="tipo-valencia">🔬 Tipo de valencia:</label>
+                    <select id="tipo-valencia" class="dropdown">
+                        <option value="">Selecciona el tipo</option>
+                        <option value="fija">Valencia fija</option>
+                        <option value="variable">Valencia variable</option>
+                    </select>
+                </div>
+
+                <!-- Valencias -->
+                <div class="form-group">
+                    <label id="instrucciones-valencia">🎯 Selecciona las valencias del elemento:</label>
+                    <div class="checkbox-grid">
+                        <div class="checkbox-card" onclick="toggleCheckbox('monovalente')">
+                            <input type="checkbox" id="monovalente" name="valencias" value="monovalente">
+                            <label for="monovalente">Monovalente (+1)</label>
+                        </div>
+                        <div class="checkbox-card" onclick="toggleCheckbox('divalente')">
+                            <input type="checkbox" id="divalente" name="valencias" value="divalente">
+                            <label for="divalente">Divalente (+2)</label>
+                        </div>
+                        <div class="checkbox-card" onclick="toggleCheckbox('trivalente')">
+                            <input type="checkbox" id="trivalente" name="valencias" value="trivalente">
+                            <label for="trivalente">Trivalente (+3)</label>
+                        </div>
+                        <div class="checkbox-card" onclick="toggleCheckbox('tetravalente')">
+                            <input type="checkbox" id="tetravalente" name="valencias" value="tetravalente">
+                            <label for="tetravalente">Tetravalente (+4)</label>
+                        </div>
+                        <div class="checkbox-card" onclick="toggleCheckbox('pentavalente')">
+                            <input type="checkbox" id="pentavalente" name="valencias" value="pentavalente">
+                            <label for="pentavalente">Pentavalente (+5)</label>
+                        </div>
+                        <div class="checkbox-card" onclick="toggleCheckbox('hexavalente')">
+                            <input type="checkbox" id="hexavalente" name="valencias" value="hexavalente">
+                            <label for="hexavalente">Hexavalente (+6)</label>
+                        </div>
+                        <div class="checkbox-card" onclick="toggleCheckbox('heptavalente')">
+                            <input type="checkbox" id="heptavalente" name="valencias" value="heptavalente">
+                            <label for="heptavalente">Heptavalente (+7)</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Botón comprobar -->
+                <button type="button" class="btn-primary" id="verificar">
+                    <svg style="width: 20px; height: 20px; margin-right: 8px; fill: currentColor;" viewBox="0 0 24 24">
+                        <path d="M9,20.42L2.79,14.21L5.62,11.38L9,14.77L18.88,4.88L21.71,7.71L9,20.42Z"/>
+                    </svg>
+                    Comprobar Respuesta
+                </button>
+
+                <!-- Botón nuevo elemento -->
+                <div style="text-align: center; margin-top: 1.5rem;">
+                    <button class="btn-secondary" id="nuevo-elemento">
+                        Nuevo Elemento
+                        <svg style="width: 16px; height: 16px; margin-left: 8px; fill: currentColor;" viewBox="0 0 24 24">
+                            <path d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Resultado -->
+            <div id="resultado" class="resultado" style="display: none;">
+                <!-- El contenido se genera dinámicamente desde JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="../javascript/elementos.js"></script>
+    <script src="../javascript/adivinar.js"></script>
+    <script>
+        // Función para alternar checkboxes
+        function toggleCheckbox(id) {
+            const checkbox = document.getElementById(id);
+            const card = checkbox.parentElement;
+            
+            checkbox.checked = !checkbox.checked;
+            
+            if (checkbox.checked) {
+                card.classList.add('selected');
+            } else {
+                card.classList.remove('selected');
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,305 @@
+elementos[]
+  nombre = hidrogeno
+  simbolo = H
+  tipoValencia = fija
+  valencia = monovalente
+elementos[]
+  nombre = litio
+  simbolo = Li
+  tipoValencia = fija
+  valencia = monovalente
+elementos[]
+  nombre = sodio
+  simbolo = Na
+  tipoValencia = fija
+  valencia = monovalente
+elementos[]
+  nombre = potasio
+  simbolo = K
+  tipoValencia = fija
+  valencia = monovalente
+elementos[]
+  nombre = rubidio
+  simbolo = Rb
+  tipoValencia = fija
+  valencia = monovalente
+elementos[]
+  nombre = cesio
+  simbolo = Cs
+  tipoValencia = fija
+  valencia = monovalente
+elementos[]
+  nombre = francio
+  simbolo = Fr
+  tipoValencia = fija
+  valencia = monovalente
+elementos[]
+  nombre = plata
+  simbolo = Ag
+  tipoValencia = fija
+  valencia = monovalente
+elementos[]
+  nombre = amonio
+  simbolo = NH4
+  tipoValencia = fija
+  valencia = monovalente
+elementos[]
+  nombre = calcio
+  simbolo = Ca
+  tipoValencia = fija
+  valencia = divalentes
+elementos[]
+  nombre = cadmio
+  simbolo = Cd
+  tipoValencia = fija
+  valencia = divalentes
+elementos[]
+  nombre = bario
+  simbolo = Ba
+  tipoValencia = fija
+  valencia = divalentes
+elementos[]
+  nombre = berilio
+  simbolo = Be
+  tipoValencia = fija
+  valencia = divalentes
+elementos[]
+  nombre = estroncio
+  simbolo = Sr
+  tipoValencia = fija
+  valencia = divalentes
+elementos[]
+  nombre = magnesio
+  simbolo = Mg
+  tipoValencia = fija
+  valencia = divalentes
+elementos[]
+  nombre = radio
+  simbolo = Ra
+  tipoValencia = fija
+  valencia = divalentes
+elementos[]
+  nombre = zinc
+  simbolo = Zn
+  tipoValencia = fija
+  valencia = divalentes
+elementos[]
+  nombre = aluminio
+  simbolo = Al
+  tipoValencia = fija
+  valencia = trivalentes
+elementos[]
+  nombre = bismuto
+  simbolo = Bi
+  tipoValencia = fija
+  valencia = trivalentes
+elementos[]
+  nombre = distrosio
+  simbolo = Dy
+  tipoValencia = fija
+  valencia = trivalentes
+elementos[]
+  nombre = erbio
+  simbolo = Er
+  tipoValencia = fija
+  valencia = trivalentes
+elementos[]
+  nombre = Escandio
+  simbolo = Sc
+  tipoValencia = fija
+  valencia = trivalentes
+elementos[]
+  nombre = gadolinio
+  simbolo = Gd
+  tipoValencia = fija
+  valencia = trivalentes
+elementos[]
+  nombre = galio
+  simbolo = Ga
+  tipoValencia = fija
+  valencia = trivalentes
+elementos[]
+  nombre = europio
+  simbolo = Eu
+  tipoValencia = fija
+  valencia = trivalentes
+elementos[]
+  nombre = holmio
+  simbolo = Ho
+  tipoValencia = fija
+  valencia = trivalentes
+elementos[]
+  nombre = indio
+  simbolo = In
+  tipoValencia = fija
+  valencia = trivalentes
+elementos[]
+  nombre = itrio
+  simbolo = Y
+  tipoValencia = fija
+  valencia = trivalentes
+elementos[]
+  nombre = iterbio
+  simbolo = Yb
+  tipoValencia = fija
+  valencia = trivalentes
+elementos[]
+  nombre = lantano
+  simbolo = La
+  tipoValencia = fija
+  valencia = trivalentes
+elementos[]
+  nombre = hafnio
+  simbolo = Hf
+  tipoValencia = fija
+  valencia = tetravalentes
+elementos[]
+  nombre = iridio
+  simbolo = ir
+  tipoValencia = fija
+  valencia = tetravalentes
+elementos[]
+  nombre = osmio
+  simbolo = os
+  tipoValencia = fija
+  valencia = tetravalentes
+elementos[]
+  nombre = platino
+  simbolo = Pt
+  tipoValencia = fija
+  valencia = tetravalentes
+elementos[]
+  nombre = renio
+  simbolo = Re
+  tipoValencia = fija
+  valencia = tetravalentes
+elementos[]
+  nombre = titanio
+  simbolo = Ti
+  tipoValencia = fija
+  valencia = tetravalentes
+elementos[]
+  nombre = torio
+  simbolo = Th
+  tipoValencia = fija
+  valencia = tetravalentes
+elementos[]
+  nombre = zirconio
+  simbolo = Zr
+  tipoValencia = fija
+  valencia = tetravalentes
+elementos[]
+  nombre = molibdeno
+  simbolo = Mo
+  tipoValencia = fija
+  valencia = hexavalentes
+elementos[]
+  nombre = wolframio
+  simbolo = W
+  tipoValencia = fija
+  valencia = hexavalentes
+elementos[]
+  nombre = uranio
+  simbolo = U
+  tipoValencia = fija
+  valencia = hexavalentes
+elementos[]
+  nombre = tecnecio
+  simbolo = Tc
+  tipoValencia = fija
+  valencia = heptavalante
+elementos[]
+  nombre = cobre
+  simbolo = Cu
+  tipoValencia = variable
+  valencia[] = monovalente,divalente
+elementos[]
+  nombre = mercurio
+  simbolo = Hg
+  tipoValencia = variable
+  valencia[] = monovalente,divalente
+elementos[]
+  nombre = oro
+  simbolo = Au
+  tipoValencia = variable
+  valencia[] = monovalente,trivalente
+elementos[]
+  nombre = talio
+  simbolo = Tl
+  tipoValencia = variable
+  valencia[] = monovalente,trivalente
+elementos[]
+  nombre = cromo
+  simbolo = Cr
+  tipoValencia = variable
+  valencia[] = divalente,trivalente
+elementos[]
+  nombre = hierro
+  simbolo = Fe
+  tipoValencia = variable
+  valencia[] = divalente,trivalente
+elementos[]
+  nombre = manganeso
+  simbolo = Mn
+  tipoValencia = variable
+  valencia[] = divalente,trivalente
+elementos[]
+  nombre = niquel
+  simbolo = Ni
+  tipoValencia = variable
+  valencia[] = divalente,trivalente
+elementos[]
+  nombre = cobalto
+  simbolo = Co
+  tipoValencia = variable
+  valencia[] = divalente,trivalente
+elementos[]
+  nombre = plomo
+  simbolo = Pb
+  tipoValencia = variable
+  valencia[] = divalente,tetravalente
+elementos[]
+  nombre = estaño
+  simbolo = Sn
+  tipoValencia = variable
+  valencia[] = divalente,tetravalente
+elementos[]
+  nombre = paladio
+  simbolo = Pd
+  tipoValencia = variable
+  valencia[] = divalente,tetravalente
+elementos[]
+  nombre = palatino
+  simbolo = Pt
+  tipoValencia = variable
+  valencia[] = divalente,tetravalente
+elementos[]
+  nombre = cerio
+  simbolo = Ce
+  tipoValencia = variable
+  valencia[] = trivalente,tetravalente
+elementos[]
+  nombre = praseodimio
+  simbolo = Pr
+  tipoValencia = variable
+  valencia[] = trivalente,tetravalente
+elementos[]
+  nombre = terbio
+  simbolo = Tb
+  tipoValencia = variable
+  valencia[] = trivalente,tetravalente
+elementos[]
+  nombre = niobio
+  simbolo = Nb
+  tipoValencia = variable
+  valencia[] = trivalente,pentavalente
+elementos[]
+  nombre = vanadio
+  simbolo = V
+  tipoValencia = variable
+  valencia[] = trivalente,pentavalente
+elementos[]
+  nombre = tantalio
+  simbolo = Ta
+  tipoValencia = variable
+  valencia[] = trivalente,pentavalente
