@@ -60,6 +60,3 @@ Un programa educativo en **HTML, CSS y JavaScript vanilla** que ayuda a practica
 - **Optimizado:** Sin librerías externas.  
 - **Accesibilidad:** Labels, contraste y navegación por teclado.  
 
----
-
-## 📂 Estructura del Proyecto
